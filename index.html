@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المتخصصون للمفاتيح - الباحة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-key text-blue-700 text-3xl ml-2"></i>
+                <span class="text-2xl font-black text-blue-900">المتخصصون للمفاتيح</span>
+            </div>
+            <div class="hidden md:flex space-x-reverse space-x-8 font-bold text-gray-600">
+                <a href="#home" class="hover:text-blue-700">الرئيسية</a>
+                <a href="#services" class="hover:text-blue-700">خدماتنا</a>
+                <a href="#contact" class="hover:text-blue-700">اتصل بنا</a>
+            </div>
+            <a href="tel:+966541013629" class="bg-blue-700 text-white px-6 py-2 rounded-full font-bold hover:bg-blue-800 transition">
+                اتصل الآن
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20 px-6">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-center md:text-right">
+                <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight">نسخ وصيانة جميع أنواع المفاتيح بدقة واحترافية</h1>
+                <p class="text-xl mb-8 opacity-90">نحن خيارك الأول في الباحة لخدمات مفاتيح السيارات، المنازل، والشاحنات. نصلك أينما كنت بأحدث التقنيات.</p>
+                <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                    <a href="https://wa.me/966541013629" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg flex items-center justify-center">
+                        <i class="fab fa-whatsapp ml-2"></i> تواصل عبر واتساب
+                    </a>
+                    <a href="#services" class="bg-white text-blue-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 flex items-center justify-center">
+                        استعرض خدماتنا
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center">
+                <div class="relative w-64 h-64 md:w-96 md:h-96 bg-white/10 rounded-full flex items-center justify-center border-4 border-white/20">
+                     <i class="fas fa-key text-9xl text-white opacity-80"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6">
+                    <i class="fas fa-bolt text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">سرعة في التنفيذ</h3>
+                    <p class="text-gray-600">نقدر وقتك، لذا نضمن لك إنجاز العمل في أسرع وقت ممكن.</p>
+                </div>
+                <div class="p-6">
+                    <i class="fas fa-microchip text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">أحدث الأجهزة</h3>
+                    <p class="text-gray-600">نستخدم أجهزة كمبيوتر متطورة لبرمجة ونسخ مفاتيح السيارات الحديثة.</p>
+                </div>
+                <div class="p-6">
+                    <i class="fas fa-shield-alt text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">ضمان الجودة</h3>
+                    <p class="text-gray-600">نضمن لك عمل المفاتيح بدقة تامة دون أي مشاكل فنية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-black text-blue-900 mb-4">خدماتنا المتكاملة</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white p-8 rounded-2xl shadow-lg text-center border-b-4 border-blue-600">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-blue-700 text-3xl">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-blue-900">مفاتيح السيارات</h3>
+                    <p class="text-gray-600">برمجة ونسخ جميع أنواع مفاتيح السيارات الذكية والبصمة.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card bg-white p-8 rounded-2xl shadow-lg text-center border-b-4 border-blue-600">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-blue-700 text-3xl">
+                        <i class="fas fa-door-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-blue-900">مفاتيح أبواب السيارات</h3>
+                    <p class="text-gray-600">فتح ونسخ مفاتيح أبواب السيارات بجميع موديلاتها باحترافية.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card bg-white p-8 rounded-2xl shadow-lg text-center border-b-4 border-blue-600">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-blue-700 text-3xl">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-blue-900">مفاتيح الشاحنات</h3>
+                    <p class="text-gray-600">خدمة متخصصة لنسخ وبرمجة مفاتيح الشاحنات والمعدات الثقيلة.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card bg-white p-8 rounded-2xl shadow-lg text-center border-b-4 border-blue-600">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-blue-700 text-3xl">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-blue-900">مفاتيح المنازل</h3>
+                    <p class="text-gray-600">نسخ جميع أنواع مفاتيح الأبواب المنزلية والخزائن والقفل المركزي.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-12 bg-blue-900 rounded-3xl overflow-hidden shadow-2xl">
+                <!-- Text Content -->
+                <div class="md:w-1/2 p-10 lg:p-16 text-white">
+                    <h2 class="text-3xl font-black mb-8">أين تجدنا؟</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 ml-4 text-2xl text-blue-400"></i>
+                            <div>
+                                <h4 class="font-bold text-xl">العنوان</h4>
+                                <p class="opacity-80">المملكة العربية السعودية، الباحة<br>شارع طريق الملك عبد العزيز</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-phone mt-1 ml-4 text-2xl text-blue-400"></i>
+                            <div>
+                                <h4 class="font-bold text-xl">تواصل معنا</h4>
+                                <p class="opacity-80">اتصال: <a href="tel:+966541013629" class="hover:underline font-ltr">+966 54 101 3629</a></p>
+                                <p class="opacity-80">واتساب: <a href="https://wa.me/966541013629" class="hover:underline font-ltr">+966 54 101 3629</a></p>
+                            </div>
+                        </div>
+                        <div class="pt-8">
+                            <a href="https://wa.me/966541013629" class="inline-block bg-white text-blue-900 px-10 py-4 rounded-xl font-black hover:bg-gray-100 transition shadow-lg">
+                                أرسل موقعك الآن
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Visual Map Placeholder -->
+                <div class="md:w-1/2 h-64 md:h-auto bg-gray-200 relative flex items-center justify-center overflow-hidden">
+                    <div class="text-center p-8">
+                         <i class="fas fa-map-marked-alt text-6xl text-blue-900 mb-4 opacity-30"></i>
+                         <p class="text-blue-900 font-bold">موقعنا في شارع طريق الملك عبد العزيز بالباحة</p>
+                         <p class="text-gray-500 text-sm mt-2">المتخصصون للمفاتيح</p>
+                         <a href="https://www.google.com/maps/search/?api=1&query=طريق+الملك+عبدالعزيز+الباحة" target="_blank" class="mt-4 inline-block text-blue-700 underline font-bold">افتح في خرائط جوجل</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-10 text-center">
+        <p class="text-gray-600 font-bold">جميع الحقوق محفوظة &copy; 2024 المتخصصون للمفاتيح - الباحة</p>
+        <div class="mt-4 text-sm text-gray-500">تم التصميم باحترافية لخدمتكم</div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="floating-whatsapp">
+        <a href="https://wa.me/966541013629" target="_blank" class="bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 transition-transform hover:scale-110">
+            <i class="fab fa-whatsapp text-3xl"></i>
+        </a>
+    </div>
+
+</body>
+</html>
